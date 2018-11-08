@@ -4,6 +4,7 @@ Please read the [workshop web pages](https://www.mdanalysis.org/WorkshopHackatho
 
 # Participants
 * [[installation troubleshooting]]
+* [[download data]]
 
 # Instructors
 
