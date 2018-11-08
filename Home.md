@@ -5,7 +5,7 @@ Please read the [workshop web pages](https://www.mdanalysis.org/WorkshopHackatho
 # Participants
 * [[installation troubleshooting]]
 
-# Developer section
+# Instructors
 
 Notes for the workshop: during preparation, take notes during testing and collect them here if there's no better place.
 
