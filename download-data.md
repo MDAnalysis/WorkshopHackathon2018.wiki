@@ -7,14 +7,14 @@ python
 and in Python execute the following commands
 ```python
 from MDAnalysisData import datasets as data
-data.fetch_adk_equilibrium()
-data.fetch_nhaa_equilibrium()
-data.fetch_ifabp_water()
-data.fetch_CG_fiber()
+_ = data.fetch_adk_equilibrium()
+_ = data.fetch_nhaa_equilibrium()
+_ = data.fetch_ifabp_water()
+_ = data.fetch_CG_fiber()
 print(data.get_data_home())
 ```
 
-You should see a progressbar for the download of each file. The last line prints the exact location of the directory where all the downloaded files are stored. See [Managing data with MDAnalysisData](https://www.mdanalysis.org/MDAnalysisData/usage.html#managing-data) for more information for how and where trajectories are stored.
+You should see a progressbar for the download of each file (the `_ = ...` just assigns the output to a dummy variable because it is not important right now). The last line prints the exact location of the directory where all the downloaded files are stored. See [Managing data with MDAnalysisData](https://www.mdanalysis.org/MDAnalysisData/usage.html#managing-data) for more information for how and where trajectories are stored.
 
 These commands will download data files and store them on your laptop in the `~/MDAnalysis_data` directory. 
 
